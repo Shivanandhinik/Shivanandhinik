@@ -1,68 +1,91 @@
 
-<!-- ==========================================================
-     SHIVANANDHINI | GITHUB PROFILE README | Developer Portfolio
-=========================================================== -->
+<!-- =====================================================
+     SHIVANANDHINI | GITHUB PROFILE
+====================================================== -->
 
+<!-- HEADER BANNER -->
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:EF93C4,50:F8BBD0,100:FF69B4&height=220&section=header&text=Welcome%20to%20My%20Profile&fontSize=38&fontColor=ffffff&animation=fadeIn&fontAlignY=38"/>
-    <source media="(prefers-color-scheme: light)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:F8BBD0,50:EF93C4,100:FF69B4&height=220&section=header&text=Welcome%20to%20My%20Profile&fontSize=38&fontColor=ffffff&animation=fadeIn&fontAlignY=38"/>
-    <img src="https://capsule-render.vercel.app/api?type=waving&color=0:EF93C4,50:F8BBD0,100:FF69B4&height=220&section=header&text=Welcome%20to%20My%20Profile&fontSize=38&fontColor=ffffff&animation=fadeIn&fontAlignY=38" width="100%" alt="Pink Welcome Banner"/>
+    <source media="(prefers-color-scheme: dark)"
+      srcset="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,45:1D4ED8,100:60A5FA&height=230&section=header&text=Welcome%20to%20My%20GitHub&fontSize=36&fontColor=FFFFFF&fontAlignY=38&animation=fadeIn"/>
+    <source media="(prefers-color-scheme: light)"
+      srcset="https://capsule-render.vercel.app/api?type=waving&color=0:1E40AF,50:2563EB,100:60A5FA&height=230&section=header&text=Welcome%20to%20My%20GitHub&fontSize=36&fontColor=FFFFFF&fontAlignY=38&animation=fadeIn"/>
+    <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,45:1D4ED8,100:60A5FA&height=230&section=header&text=Welcome%20to%20My%20GitHub&fontSize=36&fontColor=FFFFFF&fontAlignY=38&animation=fadeIn" width="100%" alt="Blue developer banner"/>
   </picture>
 </p>
 
-<!-- Main Heading -->
+<!-- INTRODUCTION -->
 <h1 align="center">
-  Hey there, I'm SHIVANANDHINI 👋
+  Hi, I'm SHIVANANDHINI 👋
 </h1>
 
 <h3 align="center">
-  💗 Python Developer | Full Stack Developer | Tech Enthusiast
+  Python Developer | Backend Developer | Software Development Enthusiast
 </h3>
 
-<!-- Animated Typing -->
 <p align="center">
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3000&pause=1000&color=EF93C4&center=true&vCenter=true&width=650&lines=Python+Developer+%F0%9F%90%8D;Full+Stack+Developer+%F0%9F%92%BB;Building+Creative+Projects+%E2%9C%A8;Learning+Something+New+Every+Day+%F0%9F%8C%B8" alt="Typing SVG"/>
-  </a>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=21&duration=3000&pause=1000&color=60A5FA&center=true&vCenter=true&width=650&lines=Python+Developer+%F0%9F%90%8D;Building+Practical+Applications+%F0%9F%92%BB;Backend+Development+Enthusiast+%E2%9A%A1;Turning+Ideas+Into+Code+%F0%9F%9A%80;Always+Learning+and+Growing+%F0%9F%8C%B1" alt="Typing animation"/>
 </p>
 
-<!-- Profile Badges -->
+<!-- PROFILE BADGES -->
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=Shivanandhinik&label=PROFILE+VIEWS&color=EF93C4&style=for-the-badge" alt="Profile Views"/>
-  <img src="https://img.shields.io/github/followers/Shivanandhinik?label=FOLLOWERS&style=for-the-badge&color=F8BBD0&labelColor=24292e" alt="Followers"/>
-  <img src="https://img.shields.io/github/stars/Shivanandhinik?label=STARS&style=for-the-badge&color=FF69B4&labelColor=24292e" alt="GitHub Stars"/>
+  <img src="https://komarev.com/ghpvc/?username=Shivanandhinik&label=PROFILE%20VIEWS&color=2563EB&style=for-the-badge" alt="Profile views"/>
+  <img src="https://img.shields.io/github/followers/Shivanandhinik?label=FOLLOWERS&style=for-the-badge&color=3B82F6&labelColor=0D1117" alt="Followers"/>
+  <img src="https://img.shields.io/github/stars/Shivanandhinik?label=TOTAL%20STARS&style=for-the-badge&color=60A5FA&labelColor=0D1117" alt="Stars"/>
+</p>
+
+<p align="center">
+  <a href="https://github.com/Shivanandhinik">
+    <img src="https://img.shields.io/badge/GitHub-Profile-161B22?style=flat-square&logo=github&logoColor=white"/>
+  </a>
+  <a href="https://shivanandhinik.github.io/Portfolio/">
+    <img src="https://img.shields.io/badge/Portfolio-Visit-2563EB?style=flat-square&logo=googlechrome&logoColor=white"/>
+  </a>
 </p>
 
 ---
 
 <!-- ABOUT ME -->
-<h2 align="center">🌸 About Me</h2>
+<h2 align="center">👩‍💻 About Me</h2>
 
-<table align="center" width="100%">
+<table width="100%" align="center">
 <tr>
 <td width="65%" valign="middle">
 
-### Hey! I'm SHIVANANDHINI 💕
+### Hello! I'm Shivanandhini.
 
-- 👩‍💻 Passionate Python Developer.
-- 🎓 BE in Computer Science Engineering.
-- 🐍 Interested in Python Development and Backend Technologies.
-- 💻 I enjoy building practical and creative applications.
-- 🚀 Currently improving my programming and problem-solving skills.
-- 🌱 Always excited to learn new technologies.
-- 🎯 My goal is to become a skilled Software Developer.
-- 💌 Love turning ideas into meaningful projects.
+I'm a Computer Science Engineering graduate with a strong interest in Python development and backend technologies.
 
-**My Developer Mindset:**
+- 🎓 BE Computer Science Engineering
+- 🐍 Focused on Python Development
+- ⚙️ Interested in Backend Development and APIs
+- 🗄️ Working with databases and application development
+- 💻 Enjoy building real-world projects
+- 🌱 Continuously learning and improving my technical skills
+- 🎯 Aspiring to grow as a professional Python Developer
 
-`Learn` → `Build` → `Improve` → `Repeat` ♡
+**What I believe in:**
+
+Building useful things, writing clean code, solving problems and learning something new every day.
 
 </td>
 
 <td width="35%" align="center" valign="middle">
 
-<img src="YOUR_PROFILE_IMAGE_URL" width="220" alt="Shivanandhini Profile Image"/>
+<!-- YOUR GOOGLE DRIVE PHOTO -->
+<img
+  src="https://drive.google.com/uc?export=view&id=1ZD1IWnXGIQ6Dhe96PCD6PxUdpBZ2ff5m"
+  width="230"
+  height="230"
+  style="border-radius:50%; object-fit:cover; border:4px solid #3B82F6;"
+  alt="Shivanandhini profile photo"
+/>
+
+<br/>
+
+<strong>SHIVANANDHINI</strong>
+
+<sub>Python Developer</sub>
 
 </td>
 </tr>
@@ -71,14 +94,14 @@
 ---
 
 <!-- TECH STACK -->
-<h2 align="center">💻 Tech Stack & Tools</h2>
+<h2 align="center">🛠️ Technologies & Tools</h2>
 
 <p align="center">
   <strong>Programming Languages</strong>
 </p>
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,java,html,css,js&theme=light" alt="Programming Languages"/>
+  <img src="https://skillicons.dev/icons?i=python,java,html,css,js&theme=dark" alt="Programming languages"/>
 </p>
 
 <p align="center">
@@ -86,63 +109,141 @@
 </p>
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=flask,django,nodejs&theme=light" alt="Frameworks"/>
+  <img src="https://skillicons.dev/icons?i=flask&theme=dark" alt="Flask"/>
 </p>
 
 <p align="center">
-  <strong>Database & Development Tools</strong>
+  <strong>Database Technologies</strong>
 </p>
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=mysql,sqlite,supabase,git,github,vscode&theme=light" alt="Databases and Tools"/>
+  <img src="https://skillicons.dev/icons?i=sqlite,supabase,mysql&theme=dark" alt="Databases"/>
+</p>
+
+<p align="center">
+  <strong>Developer Tools</strong>
+</p>
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=git,github,vscode&theme=dark" alt="Development tools"/>
 </p>
 
 ---
 
-<!-- FEATURED PROJECTS -->
-<h2 align="center">🚀 Featured Projects</h2>
+<!-- WHAT I DO -->
+<h2 align="center">⚡ What I Do</h2>
 
-<table align="center" width="100%">
+<table width="100%">
 <tr>
+<td width="50%" valign="top">
 
-<td width="50%" align="center" valign="top">
+<h3 align="center">🐍 Python Development</h3>
 
-### 🏥 Health Prediction App
-
-A healthcare application designed to manage patient information and support health-related predictions.
-
-**Technologies:**
-
-Python | Flask | SQLite
-
-<a href="YOUR_HEALTH_PROJECT_URL">
-  <img src="https://img.shields.io/badge/VIEW%20PROJECT-EF93C4?style=for-the-badge&logo=github&logoColor=white" alt="View Health Project"/>
-</a>
+<p align="center">
+  Developing practical applications using Python, writing reusable code and solving programming problems.
+</p>
 
 </td>
+<td width="50%" valign="top">
 
-<td width="50%" align="center" valign="top">
+<h3 align="center">⚙️ Backend Development</h3>
 
-### 🌐 Personal Website
-
-A creative personal website showcasing projects, memories, poems and other content.
-
-**Technologies:**
-
-HTML | CSS | JavaScript | Supabase
-
-<a href="https://shivanandhinik.github.io/our-world/">
-  <img src="https://img.shields.io/badge/VIEW%20PROJECT-F8BBD0?style=for-the-badge&logo=github&logoColor=white" alt="View Website"/>
-</a>
+<p align="center">
+  Working with Flask, APIs, database operations and server-side application logic.
+</p>
 
 </td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 
+<h3 align="center">🗄️ Database Management</h3>
+
+<p align="center">
+  Working with SQLite and Supabase to store, manage and retrieve application data.
+</p>
+
+</td>
+<td width="50%" valign="top">
+
+<h3 align="center">🌐 Web Development</h3>
+
+<p align="center">
+  Creating interactive and responsive web experiences using HTML, CSS and JavaScript.
+</p>
+
+</td>
 </tr>
 </table>
 
+---
+
+<!-- PROJECTS -->
+<h2 align="center">🚀 Featured Projects</h2>
+
+<table width="100%">
+<tr>
+
+<td width="50%" valign="top">
+
+<h3 align="center">🏥 Health Prediction App</h3>
+
 <p align="center">
-  ✨ More exciting projects coming soon!
+  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white"/>
+  <img src="https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white"/>
 </p>
+
+<p align="center">
+  A healthcare application featuring patient record management, authentication, database integration and health-related prediction functionality.
+</p>
+
+<p align="center">
+  <a href="YOUR_HEALTH_PROJECT_REPOSITORY">
+    <img src="https://img.shields.io/badge/VIEW%20PROJECT-2563EB?style=for-the-badge&logo=github&logoColor=white"/>
+  </a>
+</p>
+
+</td>
+
+<td width="50%" valign="top">
+
+<h3 align="center">🌐 Personal Website</h3>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white"/>
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white"/>
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black"/>
+  <img src="https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=white"/>
+</p>
+
+<p align="center">
+  A personal website showcasing creative projects, memories, poems and other content with database integration.
+</p>
+
+<p align="center">
+  <a href="https://shivanandhinik.github.io/our-world/">
+    <img src="https://img.shields.io/badge/VISIT%20WEBSITE-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white"/>
+  </a>
+</p>
+
+</td>
+</tr>
+
+<tr>
+<td colspan="2" align="center">
+
+<h3>💼 Developer Portfolio</h3>
+
+<p>Explore my portfolio, projects and development journey.</p>
+
+<a href="https://shivanandhinik.github.io/Portfolio/">
+  <img src="https://img.shields.io/badge/EXPLORE%20PORTFOLIO-1D4ED8?style=for-the-badge&logo=googlechrome&logoColor=white"/>
+</a>
+
+</td>
+</tr>
+</table>
 
 ---
 
@@ -150,53 +251,48 @@ HTML | CSS | JavaScript | Supabase
 <h2 align="center">📊 GitHub Statistics</h2>
 
 <p align="center">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=Shivanandhinik&show_icons=true&theme=omni&title_color=EF93C4&icon_color=FF69B4&text_color=F8BBD0&bg_color=1A1B27&border_color=EF93C4&count_private=true" alt="GitHub Stats"/>
+  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=Shivanandhinik&show_icons=true&hide_border=true&bg_color=0D1117&title_color=60A5FA&icon_color=3B82F6&text_color=C9D1D9&ring_color=3B82F6" alt="GitHub Statistics"/>
 
-  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Shivanandhinik&layout=compact&theme=omni&title_color=EF93C4&text_color=F8BBD0&bg_color=1A1B27&border_color=EF93C4" alt="Top Languages"/>
+  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Shivanandhinik&layout=compact&hide_border=true&bg_color=0D1117&title_color=60A5FA&text_color=C9D1D9" alt="Top Languages"/>
 </p>
 
 ---
 
 <!-- GITHUB STREAK -->
-<h2 align="center">🔥 Contribution Streak</h2>
+<h2 align="center">🔥 GitHub Contribution Streak</h2>
 
 <p align="center">
-  <img width="75%" src="https://streak-stats.demolab.com?user=Shivanandhinik&theme=omni&background=1A1B27&ring=FF69B4&fire=EF93C4&currStreakLabel=F8BBD0&sideLabels=F8BBD0&dates=F8BBD0&border=EF93C4" alt="GitHub Streak"/>
+  <img width="75%" src="https://streak-stats.demolab.com?user=Shivanandhinik&hide_border=true&background=0D1117&stroke=1D4ED8&ring=60A5FA&fire=3B82F6&currStreakNum=FFFFFF&sideNums=C9D1D9&currStreakLabel=60A5FA&sideLabels=60A5FA&dates=8B949E" alt="GitHub Streak"/>
 </p>
 
 ---
 
-<!-- CONTRIBUTION ACTIVITY -->
+<!-- CONTRIBUTION GRAPH -->
 <h2 align="center">📈 Contribution Activity</h2>
 
 <p align="center">
-  <img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=Shivanandhinik&bg_color=1A1B27&color=F8BBD0&line=FF69B4&point=EF93C4&area=true&area_color=EF93C4&hide_border=false&custom_title=My%20GitHub%20Contribution%20Graph" alt="Contribution Activity Graph"/>
+  <img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=Shivanandhinik&bg_color=0D1117&color=60A5FA&line=3B82F6&point=FFFFFF&area=true&area_color=1D4ED8&hide_border=true&custom_title=Contribution%20Activity" alt="Contribution Activity Graph"/>
 </p>
 
 ---
 
 <!-- CONTRIBUTION SNAKE -->
-<h2 align="center">🐍 My Contribution Snake</h2>
+<h2 align="center">🐍 Contribution Snake</h2>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Shivanandhinik/Shivanandhinik/output/github-contribution-grid-snake-pink.svg" alt="GitHub Contribution Snake"/>
+  <img src="https://raw.githubusercontent.com/Shivanandhinik/Shivanandhinik/output/github-contribution-grid-snake.svg" alt="GitHub Contribution Snake"/>
 </p>
 
 <!--
-===========================================================
-CONTRIBUTION SNAKE - GITHUB ACTION SETUP
-===========================================================
+========================================================
+GITHUB ACTION: CONTRIBUTION SNAKE
+========================================================
 
-STEP 1:
-Open your profile repository:
-https://github.com/Shivanandhinik/Shivanandhinik
+Create this file in your profile repository:
 
-STEP 2:
-Create this file:
 .github/workflows/snake.yml
 
-STEP 3:
-Paste the following GitHub Action:
+Paste:
 
 name: Generate Contribution Snake
 
@@ -213,15 +309,14 @@ jobs:
     runs-on: ubuntu-latest
 
     steps:
-      - name: Generate Snake Animation
+      - name: Generate Contribution Snake
         uses: Platane/snk@v3
         with:
-          github_user_name: ${{ github.repository_owner }}
+          github_user_name: Shivanandhinik
           outputs: |
-            dist/github-contribution-grid-snake.svg
-            dist/github-contribution-grid-snake-pink.svg?palette=github-light&color_snake=EF93C4
+            dist/github-contribution-grid-snake.svg?color_snake=3B82F6&color_dots=%230D1117,%23161B22,%231D4ED8,%233B82F6,%2393C5FD
 
-      - name: Push Snake Animation
+      - name: Deploy Snake
         uses: crazy-max/ghaction-github-pages@v4
         with:
           target_branch: output
@@ -229,78 +324,74 @@ jobs:
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 
-STEP 4:
-Go to repository Settings → Actions → General.
+IMPORTANT:
+1. Go to Repository Settings.
+2. Open Actions → General.
+3. Enable Read and write permissions.
+4. Open Actions tab.
+5. Run Generate Contribution Snake.
+6. The output branch will be created automatically.
 
-Under Workflow permissions, enable:
-Read and write permissions.
-
-STEP 5:
-Open Actions → Generate Contribution Snake →
-Run workflow.
-
-STEP 6:
-After successful execution, an output branch
-will be created containing your snake animation.
-
-===========================================================
+========================================================
 -->
 
 ---
 
-<!-- CONNECT WITH ME -->
-<h2 align="center">💌 Let's Connect!</h2>
+<!-- CONNECT -->
+<h2 align="center">🤝 Let's Connect</h2>
 
 <p align="center">
-  I'm always happy to connect, collaborate and explore new opportunities.
+  I'm always open to connecting with developers, learning new things and exploring exciting opportunities.
 </p>
 
 <p align="center">
 
-  <a href="https://www.linkedin.com/in/shivanandhini-k" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-EF93C4?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+  <a href="https://www.linkedin.com/in/shivanandhini-k">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
   </a>
 
-  <a href="https://shivanandhinik.github.io/Portfolio/" target="_blank">
-    <img src="https://img.shields.io/badge/Portfolio-F8BBD0?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/>
+  <a href="https://shivanandhinik.github.io/Portfolio/">
+    <img src="https://img.shields.io/badge/Portfolio-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/>
   </a>
 
   <a href="mailto:kshivanandhini1313@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-FF69B4?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
+    <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
   </a>
 
-  <a href="https://github.com/Shivanandhinik" target="_blank">
-    <img src="https://img.shields.io/badge/GitHub-EF93C4?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+  <a href="https://github.com/Shivanandhinik">
+    <img src="https://img.shields.io/badge/GitHub-161B22?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
   </a>
 
 </p>
 
 <p align="center">
-  💗 Let's build something amazing together!
+  <a href="https://www.linkedin.com/in/shivanandhini-k">
+    Let's connect and grow together!
+  </a>
 </p>
 
 ---
 
-<!-- INSPIRATION -->
-<h2 align="center">🌷 A Little Inspiration</h2>
+<!-- QUOTE -->
+<h2 align="center">💡 Developer Philosophy</h2>
 
 <p align="center">
-  <i>"Every expert was once a beginner. Keep learning, keep building, and never stop growing."</i>
+  <i>"Great things are built one line of code at a time."</i>
 </p>
 
 <p align="center">
-  💗 Code with passion. Create with purpose. Grow with confidence. 💗
+  <strong>Think • Code • Build • Improve</strong>
 </p>
 
 <!-- FOOTER -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:EF93C4,50:F8BBD0,100:FF69B4&height=130&section=footer&animation=fadeIn" width="100%" alt="Pink Waving Footer"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,45:1D4ED8,100:60A5FA&height=150&section=footer&animation=fadeIn" width="100%" alt="Blue footer"/>
 </p>
 
 <h3 align="center">
-  Thanks for visiting my profile! 🌸
+  Thanks for visiting my GitHub profile! 💙
 </h3>
 
 <p align="center">
-  <b>Made with 💗 by SHIVANANDHINI</b>
+  <b>Designed & Developed with 💙 by SHIVANANDHINI</b>
 </p>
