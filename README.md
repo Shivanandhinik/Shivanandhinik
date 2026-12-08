@@ -247,7 +247,7 @@ Building useful things, writing clean code, solving problems and learning someth
 
 ---
 
-<!-- GITHUB STATISTICS -->
+<!-- GITHUB STATISTICS 
 <h2 align="center">📊 GitHub Statistics</h2>
 
 <p align="center">
@@ -255,34 +255,34 @@ Building useful things, writing clean code, solving problems and learning someth
 
   <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Shivanandhinik&layout=compact&hide_border=true&bg_color=0D1117&title_color=60A5FA&text_color=C9D1D9" alt="Top Languages"/>
 </p>
-
+-->
 ---
 
-<!-- GITHUB STREAK -->
+<!-- GITHUB STREAK 
 <h2 align="center">🔥 GitHub Contribution Streak</h2>
 
 <p align="center">
   <img width="75%" src="https://streak-stats.demolab.com?user=Shivanandhinik&hide_border=true&background=0D1117&stroke=1D4ED8&ring=60A5FA&fire=3B82F6&currStreakNum=FFFFFF&sideNums=C9D1D9&currStreakLabel=60A5FA&sideLabels=60A5FA&dates=8B949E" alt="GitHub Streak"/>
 </p>
-
+-->
 ---
 
-<!-- CONTRIBUTION GRAPH -->
+<!-- CONTRIBUTION GRAPH 
 <h2 align="center">📈 Contribution Activity</h2>
 
 <p align="center">
   <img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=Shivanandhinik&bg_color=0D1117&color=60A5FA&line=3B82F6&point=FFFFFF&area=true&area_color=1D4ED8&hide_border=true&custom_title=Contribution%20Activity" alt="Contribution Activity Graph"/>
 </p>
-
+-->
 ---
 
-<!-- CONTRIBUTION SNAKE -->
+<!-- CONTRIBUTION SNAKE 
 <h2 align="center">🐍 Contribution Snake</h2>
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/Shivanandhinik/Shivanandhinik/output/github-contribution-grid-snake.svg" alt="GitHub Contribution Snake"/>
 </p>
-
+-->
 <!--
 ========================================================
 GITHUB ACTION: CONTRIBUTION SNAKE
